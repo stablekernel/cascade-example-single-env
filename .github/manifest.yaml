@@ -30,6 +30,6 @@ ci:
           deployed_by: joshua-temple
   latest_release:
     version: v0.1.0
-    sha: 11a609af29da5f4eaa493a1b9e3f38abda694ae4
-    released_on: "2026-12-02T08:56:49Z"
+    sha: 24b929254a0b7e8598b030997b7b0ba8119065e6
+    released_on: "2026-12-03T08:55:03Z"
     released_by: joshua-temple
