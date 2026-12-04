@@ -19,14 +19,14 @@ ci:
         triggers: []
   state:
     prod:
-      sha: 24b929254a0b7e8598b030997b7b0ba8119065e6
-      version: v1.1.4-rc.3
-      committed_at: "2026-12-03T08:52:42Z"
+      sha: 4f0114a0e7e052f5ee9ceeb374eeb6f894b8b229
+      version: v0.1.0-rc.0
+      committed_at: "2026-12-04T08:39:52Z"
       committed_by: joshua-temple
       deploys:
         app:
-          sha: 24b929254a0b7e8598b030997b7b0ba8119065e6
-          deployed_at: "2026-12-03T08:52:42Z"
+          sha: 4f0114a0e7e052f5ee9ceeb374eeb6f894b8b229
+          deployed_at: "2026-12-04T08:39:52Z"
           deployed_by: joshua-temple
   latest_release:
     version: v0.1.0
