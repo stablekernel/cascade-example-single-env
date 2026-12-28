@@ -19,19 +19,19 @@ ci:
         triggers: []
   state:
     prod:
-      sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
-      version: v0.1.0-rc.2
-      committed_at: "2026-12-28T14:33:56Z"
+      sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
+      version: v0.1.0-rc.3
+      committed_at: "2026-12-28T15:51:59Z"
       committed_by: joshua-temple
       deploys:
         app:
-          sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
-          deployed_at: "2026-12-28T14:33:56Z"
+          sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
+          deployed_at: "2026-12-28T15:51:59Z"
           deployed_by: joshua-temple
       builds:
         app:
-          sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
-          successful_sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
+          sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
+          successful_sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
   latest_release:
     version: v0.1.0
     sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
