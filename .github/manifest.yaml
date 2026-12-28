@@ -34,6 +34,6 @@ ci:
           successful_sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
   latest_release:
     version: v0.1.0
-    sha: 9e882dd1f9db05783542d2ef2d7f7da9600bb3b6
-    released_on: "2026-12-28T14:36:20Z"
+    sha: 17cc7dbb019ce5ea389573f29a36d94add75eece
+    released_on: "2026-12-28T15:54:32Z"
     released_by: joshua-temple
